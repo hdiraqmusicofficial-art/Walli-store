@@ -1,0 +1,6 @@
+{
+  "name": "Wall-i Store",
+  "description": "متجر Wall-i Store الإلكتروني — كل ما تحتاجه في مكان واحد مع توصيل سريع لكل محافظات العراق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

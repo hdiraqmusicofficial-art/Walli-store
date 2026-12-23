@@ -1,0 +1,21 @@
+{
+  "appId": "com.wallistore.app",
+  "appName": "Wall-i Store",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#050608",
+    "allowMixedContent": false,
+    "captureInput": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "backgroundColor": "#050608",
+      "showSpinner": false
+    }
+  }
+}
